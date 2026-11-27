@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "x402-http-payment-negotiator"
+version = "0.1.0"
+description = "HTTP 402 Payment Required invoice parser, per-call/daily budget capper, nonce replay guard, and X-PAYMENT header payload builder for agent APIs"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+x402-http-payment-negotiator = "x402_http_payment_negotiator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["x402_http_payment_negotiator*"]
